@@ -1,14 +1,14 @@
 {
-  "name": "playwright-playground",
-  "version": "1.0.0",
-  "main": "index.js",
-  "scripts": {},
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
-  "devDependencies": {
-    "@playwright/test": "^1.55.0",
-    "@types/node": "^24.3.0"
-  }
+    "name": "playwright-playground",
+    "version": "0.0.0",
+    "scripts": {
+        "format": "prettier --write .",
+        "screenshot": "rimraf out && playwright test tests/screenshot.test.ts"
+    },
+    "devDependencies": {
+        "@playwright/test": "^1.55.0",
+        "@types/node": "^24.3.0",
+        "prettier": "^3.6.2",
+        "rimraf": "^6.0.1"
+    }
 }
